@@ -1,0 +1,16 @@
+{
+  "analysis_id": "demo-clarification-001",
+  "outcome": "needs_clarification",
+  "classification": {
+    "category": "Unknown",
+    "subcategory": "Unknown",
+    "priority": "Unknown",
+    "assignment_group": "Service Desk",
+    "confidence": {"category": 0.2, "subcategory": 0.15, "priority": 0.25, "assignment_group": 0.3}
+  },
+  "recommendation": {
+    "clarifying_question": "Which application is affected, and what exact error message do you see?",
+    "paths": []
+  },
+  "similar": []
+}

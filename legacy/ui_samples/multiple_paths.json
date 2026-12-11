@@ -1,0 +1,30 @@
+{
+  "analysis_id": "demo-multiple-paths-001",
+  "outcome": "multiple_paths",
+  "classification": {
+    "category": "Network",
+    "subcategory": "VPN connectivity",
+    "priority": "P2",
+    "assignment_group": "Network Ops",
+    "confidence": {"category": 0.82, "subcategory": 0.74, "priority": 0.68, "assignment_group": 0.77}
+  },
+  "recommendation": {
+    "confidence": 0.58,
+    "paths": [
+      {
+        "root_cause": "The VPN profile may have an outdated authentication setting.",
+        "steps": ["Confirm the VPN profile and authentication method.", "Reconnect using the current profile.", "Escalate to Network Ops if the issue continues."],
+        "evidence": [{"ticket_id": "DEMO-NET-01", "quote": "VPN login failed after a profile update.", "reason": "This demo example supports checking profile configuration."}]
+      },
+      {
+        "root_cause": "An unstable local network may be interrupting the VPN tunnel.",
+        "steps": ["Test the connection on a stable network.", "Record the time and any VPN error code.", "Escalate with the connection logs if disconnects persist."],
+        "evidence": [{"ticket_id": "DEMO-NET-02", "quote": "VPN disconnects when the home connection drops.", "reason": "This demo example supports checking local connectivity."}]
+      }
+    ]
+  },
+  "similar": [
+    {"ticket_id": "DEMO-NET-01", "title": "VPN login fails after profile update", "status": "Resolved", "cause_label": "VPN profile configuration", "bm25_rank": 1, "vector_rank": 2, "fused_score": 0.0478, "rerank_score": 7},
+    {"ticket_id": "DEMO-NET-02", "title": "VPN disconnects on unstable home network", "status": "Resolved", "cause_label": "Unstable local network", "bm25_rank": 2, "vector_rank": 1, "fused_score": 0.0476, "rerank_score": 7}
+  ]
+}

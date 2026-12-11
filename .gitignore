@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+
+# Cached ticket vectors (rebuilt automatically)
+data/ticket_vectors.npy
+data/ticket_vectors.sha256
+
+# Local SQLite database (audit records, feedback)
+data/*.db
+
+# Personal notes and plans: kept on the laptop, not in the repo
+docs/*.pdf
+docs/idea.md
+docs/teammate_*_plan.md
+
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/

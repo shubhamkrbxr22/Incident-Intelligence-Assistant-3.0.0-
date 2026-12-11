@@ -1,0 +1,16 @@
+{
+  "analysis_id": "demo-human-review-001",
+  "outcome": "needs_human_review",
+  "classification": {
+    "category": "Access",
+    "subcategory": "Unknown access issue",
+    "priority": "P2",
+    "assignment_group": "Identity and Access",
+    "confidence": {"category": 0.58, "subcategory": 0.31, "priority": 0.66, "assignment_group": 0.48}
+  },
+  "recommendation": {"paths": []},
+  "similar": [
+    {"ticket_id": "DEMO-ACCESS-01", "title": "Unusual account access failure", "status": "Resolved", "cause_label": "No confirmed cause", "bm25_rank": 1, "vector_rank": 4, "fused_score": 0.035, "rerank_score": 3},
+    {"ticket_id": "DEMO-ACCESS-02", "title": "Access issue requiring specialist review", "status": "Open", "cause_label": "Under investigation", "bm25_rank": 3, "vector_rank": 2, "fused_score": 0.033, "rerank_score": 2}
+  ]
+}

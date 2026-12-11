@@ -1,0 +1,20 @@
+{
+  "analysis_id": "demo-answered-001",
+  "outcome": "answered",
+  "classification": {
+    "category": "Access",
+    "subcategory": "MFA issue",
+    "priority": "P3",
+    "assignment_group": "Identity and Access",
+    "confidence": {"category": 0.96, "subcategory": 0.91, "priority": 0.84, "assignment_group": 0.89}
+  },
+  "recommendation": {
+    "confidence": 0.88,
+    "paths": [{
+      "root_cause": "The authenticator app is blocked from sending background notifications.",
+      "steps": ["Check battery optimization for the authenticator app.", "Allow background activity and notifications.", "Retry sign-in and confirm that the approval prompt arrives."],
+      "evidence": [{"ticket_id": "INC00001", "quote": "Outlook sign-in says 'we sent a notification' but nothing appears on my phone unless I open the app.", "reason": "The resolved ticket records a matching notification issue and a verified fix."}]
+    }]
+  },
+  "similar": [{"ticket_id": "INC00001", "title": "MFA push notifications not arriving", "status": "Resolved", "cause_label": "Authenticator background notifications were blocked", "bm25_rank": 1, "vector_rank": 1, "fused_score": 0.0492, "rerank_score": 9}]
+}

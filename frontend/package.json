@@ -1,0 +1,1 @@
+{"name":"incident-intelligence-ui","private":true,"version":"3.0.0","type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0"},"devDependencies":{"vite":"^6.4.0"}}
